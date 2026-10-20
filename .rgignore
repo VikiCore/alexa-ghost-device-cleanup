@@ -1,0 +1,13 @@
+# Références accessibles explicitement, exclues des recherches générales.
+docs/archive/
+node_modules/
+.build/
+build/
+build-device/
+.pio/
+.venv/
+__pycache__/
+.pytest_cache/
+.swiftpm/
+scratchpad/
+docs/screens/
